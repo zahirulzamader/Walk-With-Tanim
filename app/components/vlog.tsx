@@ -191,9 +191,11 @@ export default function Vlog({ content }: { content?: VlogContent }) {
                           </span>
                         )}
                       </div>
-                      <span className="text-xs sm:text-sm font-medium text-foreground/70 whitespace-nowrap">
-                        {brand.name}
-                      </span>
+                      {brand.logo && (
+                        <span className="text-xs sm:text-sm font-medium text-foreground/70 whitespace-nowrap">
+                          {brand.name}
+                        </span>
+                      )}
                     </div>
                   )
                 })}
