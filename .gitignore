@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.yarn/cache
+.yarn/install-state.gz
+
+# Build outputs
+.next/
+.build/
+tsconfig.tsbuildinfo
+
+# Secrets — NEVER commit environment files
+.env
+.env.*
+!.env.example
+
+# Platform-specific (Abacus)
+.abacus.donotdelete
+.deploy/
+.logs/
+.vercel/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Prisma generated client
